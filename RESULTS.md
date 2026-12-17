@@ -17,9 +17,9 @@ To assess the performance of our models, we have employed several metrics. These
 Relation Extraction is classified into two types based on the strictness of the criteria:
 
 1. **Strict Relation Extraction**:
-   - **Criteria**: A relation is considered correct if the model correctly identifies the type of relation and the spans of the two related entities. The entity type is not considered in this evaluation.
+   - **Criteria**:  A relation is deemed correct if the relation type and the two related entities are correctly identified, both in terms of their span and entity type.
 2. **Loose Relation Extraction**:
-   - **Criteria**: A relation is deemed correct if the relation type and the two related entities are correctly identified, both in terms of their span and entity type.
+   - **Criteria**:A relation is considered correct if the model correctly identifies the type of relation and the spans of the two related entities. The entity type is not considered in this evaluation.
 
 ### Core Metrics
 
